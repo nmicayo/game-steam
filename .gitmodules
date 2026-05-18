@@ -1,0 +1,3 @@
+[submodule "appsteam"]
+	path = appsteam
+	url = https://github.com/nmicayo/steamgamebar.git

@@ -1,0 +1,6 @@
+# Claude Code & agents
+.claude/
+.agents/
+
+# Logs
+*.log
